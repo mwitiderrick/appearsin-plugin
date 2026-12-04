@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "appearsin",
+  "version": "1.0.0",
+  "description": "See whether ChatGPT, Perplexity, Gemini and Google AI answers name your brand, which pages they cite and what they get wrong, then act on it: lists to get on, AI readiness fixes, AI crawler visits and Reddit reply drafts.",
+  "author": {
+    "name": "AppearsIn",
+    "email": "hello@appearsin.com",
+    "url": "https://appearsin.com"
+  },
+  "homepage": "https://appearsin.com/docs/mcp/",
+  "repository": "https://github.com/mwitiderrick/appearsin-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai-visibility",
+    "geo",
+    "llm-seo",
+    "brand-monitoring",
+    "reddit",
+    "marketing",
+    "mcp"
+  ]
+}
