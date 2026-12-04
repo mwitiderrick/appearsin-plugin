@@ -49,11 +49,10 @@ AI engines those questions on a schedule, and stores the answers, the pages they
 ## Reddit drafts
 
 - `list_threads` (status `open` for new ones) and `get_thread` show drafts with their thread.
-- Show the user the draft text before any change. `approve_thread` queues a draft and the user's AppearsIn browser
-  extension then posts it publicly from their Reddit account: call it only after the user approves that exact text.
-  `unqueue_thread` takes it back before it posts.
 - `skip_thread` passes on a draft. `copy_thread` marks it posted by hand and returns the text and link for the user
-  to paste themselves.
+  to paste on Reddit themselves.
+- The connector cannot post or queue a draft. If the user wants AppearsIn to post it, tell them to approve it in the
+  AppearsIn app.
 
 ## Answering
 
