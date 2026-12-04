@@ -1,5 +1,6 @@
 {
   "name": "appearsin",
+  "displayName": "AppearsIn",
   "version": "1.0.0",
   "description": "See whether ChatGPT, Perplexity, Gemini and Google AI answers name your brand, which pages they cite and what they get wrong, then act on it from Claude: lists to get on, AI readiness fixes, AI crawler visits and Reddit reply drafts.",
   "author": {
